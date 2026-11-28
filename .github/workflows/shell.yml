@@ -1,5 +1,6 @@
 name: Shell quality
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - '**/*.sh'
